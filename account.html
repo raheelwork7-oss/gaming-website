@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="shortcut icon" href="logo (2).png" type="image/x-icon">
+<style>
+    .col-2{
+margin-left: 155px;
+}  
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0d0f17;
+color: #fff;
+}
+.account-page {
+padding: 40px;
+}
+.row {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 40px;
+flex-wrap: wrap;
+}
+.col-6 img {
+width: 440px;
+border-radius: 15px;
+}
+.form-container {
+background: #1b1e2b;
+padding: 30px;
+border-radius: 12px;
+width: 300px;
+}
+.form-btnn span {
+margin-right: 20px;
+cursor: pointer;
+font-size: 18px;
+}
+#Indicater {
+width: 70px;
+height: 3px;
+background: #ff0000;
+border: none;
+margin-top: 6px;
+transition: 0.4s;
+}
+form {
+display: none;
+flex-direction: column;
+margin-top: 20px;
+}
+form input {
+width: 100%;
+padding: 10px;
+border: none;
+margin-bottom: 12px;
+border-radius: 6px;
+}
+.btn {
+background: #ff0000;
+padding: 10px;
+border: none;
+border-radius: 6px;
+color: #fff;
+cursor: pointer;
+font-size: 16px;
+}
+a {
+color: #000000;
+font-size: 14px;
+text-decoration: none;
+margin-top: 10px;
+}
+#a {
+color: #ffffff;
+font-size: 14px;
+text-decoration: none;
+margin-top: 10px;
+}
+#a:hover{
+  background-color: transparent;
+  color: #ca1313;
+}
+.col-6{
+  margin-left: 0px;
+} 
+</style>
+</head>
+<body class="bn">
+
+<div class="container">
+    <div class="navbar">
+     <div class="logo"> 
+        <a href="index.html"><img src="logo (2).png" width="125px"></a>
+     </div>
+    <nav>
+        <ul id="MenuItems">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="product.html">Product</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="account.html">Login</a></li>
+        </ul>
+    </nav>
+  <img src="menu.png" class="menu-iconb" onclick="menutoggle()">
+</div>
+ </div>
+
+<!-----------account-page----------->
+
+
+<div class="account-page">
+<div class="row">
+
+
+<div class="col-6">
+<img src="https://i.pinimg.com/1200x/f4/64/8d/f4648df43c661a933cadf4a430758362.jpg" alt="Image">
+</div>
+
+
+<div class="col-2">
+<div class="form-container">
+<div class="form-btnn">
+<span onclick="loginForm()">Login</span>
+<span onclick="registerForm()">Register</span>
+<hr id="Indicater">
+</div>
+
+
+<form id="Loginform" required>
+<input type="text" placeholder="Username" required>
+<input type="password" placeholder="Password" required>
+<button type="submit" class="btn">Login</button>
+<a href="#" id="a">Forgot password?</a>
+</form>
+
+
+<form id="Regform">
+<input type="text" placeholder="Username" required>
+<input type="email" placeholder="Email" required>
+<input type="password" placeholder="Password" required>
+<button type="submit" class="btn">Register</button>
+</form>
+
+</div>
+</div>
+
+
+</div>
+</div>
+
+<!-- ----------- js ------------ -->
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+
+</script>
+<script>
+AOS.init();
+
+
+let Loginform = document.getElementById("Loginform");
+let Reform = document.getElementById("Regform");
+let Idicater = document.getElementById("Indicater");
+
+
+Loginform.style.display = "flex";
+
+
+function loginForm() {
+Loginform.style.display = "flex";
+Regform.style.display = "none";
+Indicater.style.transform = "translateX(0px)";
+}
+
+
+function registerForm() {
+Loginform.style.display = "none";
+Regform.style.display = "flex";
+Indicater.style.transform = "translateX(80px)";
+}
+</script>
+
+<!-- -----------footer------------ -->
+
+    <div class="footer" id="contact">
+    <div class="small-container">
+        <div class="row">
+
+            <div class="footer-col-1">
+                <h3>Download our App</h3>
+                <p>Download App for Android and ios mobile phone.</p>
+                <div class="app-logo">
+                    <img src="play-store.png">
+                    <img src="app-store.png">
+                </div>
+            </div>
+
+            <div class="footer-col-2">
+                <img src="logo (2).png">
+                <p>our Purpose Is To Substainbaly Make The Plesure and
+                    Benefits of Sports Accessible to the Many.</p>
+            </div>
+
+            
+
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <li>Return Policy</li>
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+
+<div class="footer-col-4">
+            <h3>Follow Us</h3>
+            <ul>
+                    <li>Facebook</li>
+                    <li>Twitter</li>
+                    <li>Instagram</li>
+                    <li>Youtube</li>
+            </ul>
+          </div>
+</div>
+<hr>
+<p class="copyright">Copyright 2025 - Wajiz.pk</p>
+ </div>
+</div>
+
+<!-- ----------js for toggle menu----------- -->
+
+ <script>
+    var MenuItems = document.getElementById("MenuItems");
+
+    MenuItems.style.maxHeight = "0px";
+
+    function menutoggle(){
+        if(MenuItems.style.maxHeight == "0px")
+        {
+            MenuItems.style.maxHeight = "200px";
+        }
+        else
+        {
+            MenuItems.style.maxHeight = "0px";
+        }
+    }
+ </script>
+
+
+<!-- ----------js for toggle form----------- -->
+
+    <script>
+        var Loginform = document.getElementById("Loginform");
+        var Regform = document.getElementById("Regform");
+        var Indicater = document.getElementById("Indicater");
+
+        function register(){
+            Regform.style.transform = "translateX(0px)";
+            Loginform.style.transform = "translateX(0px)";
+            Indicater.style.transform = "translateX(100px)";
+        }
+        function login(){
+            Regform.style.transform = "translateX(300px)";
+            Loginform.style.transform = "translateX(300px)";
+            Indicater.style.transform = "translateX(0px)";
+            
+        }
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo (2).png" type="image/x-icon">
+</head>
+<body class="bn">
+
+<div class="headerr">
+ <div class="container">
+    <div class="navbar">
+     <div class="logo"> 
+        <a href="index.html"><img src="logo (2).png" width="125px"></a>
+     </div>
+    <nav>
+        <ul>
+            <li><a id="in" href="index.html">Home</a></li>
+            <li><a id="in" href="product.html">Product</a></li>
+            <li><a id="in" href="about.html">About</a></li>
+            <li><a id="in" href="contact.html">Contact</a></li>
+            <li><a id="in" href="account.html">Login</a></li>
+        </ul>
+    </nav>
+    <img src="menu-1.png" class="menu-icons" onclick="menutoggle()">
+</div>
+ </div>
+</div>
+
+<!-- --------- hero section ------------  -->
+
+<div class="heroo">
+    <div class="hero-textt">
+        <h1 class="section-title">Get In Tech</h1>
+        <p>If you have any questions, need support, or want to collaborate, <br> feel free
+        to reach out. — we’ll get back to you shortly.</p>
+        <button class="btnn"> Learn More </button>
+    </div>
+</div>
+
+<!-- ---------- main contact ------------- -->
+
+<div class="containerr">
+<div class="left">
+<img src="https://i.pinimg.com/1200x/4c/9e/20/4c9e2068614fad7939052a172e8719cc.jpg" alt="New Image" />
+</div>
+
+
+<div class="right">
+<h1>Contact Us:</h1>
+
+
+<form>
+<div class="input-group">
+<label>Full Name:</label>
+<input type="text" />
+</div>
+
+
+<div class="input-group">
+<label>E-mail:</label>
+<input type="email" />
+</div>
+
+
+<div class="input-group">
+<label>Message:</label>
+<textarea rows="3"></textarea>
+</div>
+
+
+<button>Contact Us</button>
+</form>
+
+</div>
+</div>
+
+<!------ footer ----->
+
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p>Download App For Android And Ios Mobile Phone.</p>
+                <div class="app-logo">
+                    <img src="play-store.png">
+                    <img src="app-store.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="logo (2).png">
+                <p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Sports Accessible to the Many.</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links:</h3>
+                <ul>
+                    <li>Pinterest</li>
+                    <li>BG-Remover</li>
+                    <li>Chat GPT</li>
+                    <li>Vs Code</li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Follow us:</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Instagram</li>
+                    <li>YouTube</li>
+                    <li>Twitter</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="Copyright">Copyright 2020 - Eeasy To Make</p>
+    </div>
+</div>
+
+
+<!------ js for toggle menu ----->
+
+<script>
+    var MenuItems = document.getElementById("MenuItems");
+
+    MenuItems.style.maxHeight = "0px";
+
+    function menutoggle() {
+        if (MenuItems.style.maxHeight == "0px") {
+            MenuItems.style.maxHeight = "200px";
+        }
+        else {
+            MenuItems.style.maxHeight = "0px";
+        }
+    }
+</script>
+
+</body>
+</html>
